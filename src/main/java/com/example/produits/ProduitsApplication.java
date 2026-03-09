@@ -9,10 +9,11 @@ import org.springframework.boot.security.autoconfigure.web.servlet.SecurityFilte
 import org.springframework.boot.security.autoconfigure.web.servlet.ServletWebSecurityAutoConfiguration;
 import org.springframework.context.annotation.Bean;
 
-@SpringBootApplication(exclude = {
-        ServletWebSecurityAutoConfiguration.class,
-        SecurityFilterAutoConfiguration.class
-})
+//@SpringBootApplication(exclude = {
+//        ServletWebSecurityAutoConfiguration.class,
+//        SecurityFilterAutoConfiguration.class
+//})
+@SpringBootApplication
 public class ProduitsApplication {
 
 

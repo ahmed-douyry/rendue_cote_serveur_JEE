@@ -5,11 +5,11 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
-    <link rel="stylesheet" href="webjars/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/5.3.8/css/bootstrap.min.css}">
 </head>
 <body>
 <div class="p-3" layout:fragment="content">
-    <form th:action="@{/saveProduct}" method="post">
+    <form th:action="@{/admin/saveProduct}" method="post">
         <div class="mb-3">
             <label for="name" class="form-label">Name</label>
             <input type="text" class="form-control" id="name" name="name" th:value="${product.name}">
@@ -17,12 +17,12 @@
         </div>
         <div class="mb-3" >
             <label for="price" class="form-label">price</label>
-            <input type="text" class="form-control" id="price" name="name" th:value="${product.price}">
+            <input type="text" class="form-control" id="price" name="price" th:value="${product.price}">
             <span th:errors="${product.price}" class="text-danger" ></span>
         </div>
         <div class="mb-3" >
             <label for="quantity" class="form-label">quantity</label>
-            <input type="text" class="form-control" id="quantity" name="name" th:value="${product.quantity}">
+            <input type="text" class="form-control" id="quantity" name="quantity" th:value="${product.quantity}">
             <span th:errors="${product.quantity}" class="text-danger" ></span>
         </div>
         <div class="mb-3">

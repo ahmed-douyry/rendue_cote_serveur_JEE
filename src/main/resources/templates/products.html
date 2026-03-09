@@ -5,12 +5,12 @@ layout:decorate="layout1">
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
-    <link rel="stylesheet" href="webjars/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/5.3.8/css/bootstrap.min.css}">
 </head>
 <body>
     <div class="p-3" layout:fragment="content">
         <div class="p-3">
-            <a th:href="@{/newproduct}" class="btn btn-primary">add product</a>
+            <a th:href="@{/admin/newproduct}" class="btn btn-primary">add product</a>
 
         </div>
         <table class="table">
@@ -29,7 +29,7 @@ layout:decorate="layout1">
                 <td th:text="${product.quantity}"></td>
                 <td>
                     <a th:href="@{/edit/{id}(id=${product.id})}" class="btn btn-primary">Edit</a>
-                    <a onclick="return confirm('etes vous sure de vouloir supprimer ??')" th:href="@{/delete (id=${product.id})}" class="btn btn-danger">Delete</a>
+                    <a onclick="return confirm('etes vous sure de vouloir supprimer ??')" th:href="@{/admin/delete (id=${product.id})}" class="btn btn-danger">Delete</a>
                 </td>
             </tr>
 
